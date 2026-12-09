@@ -1,20 +1,20 @@
 {
-  "name": "pyramid_debugtoolbar",
-  "package": "pyramid_debugtoolbar",
-  "version": "1.0.0",
-  "title": "مكتبة pyramid_debugtoolbar — مكتبة pyramid_debugtoolbar للغة APL للغة APL",
-  "description": "مكتبة pyramid_debugtoolbar للغة APL. كلمات عربية للغة APL تلف حزمة pyramid_debugtoolbar.",
-  "entry": "pyramid_debugtoolbar_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyramid_debugtoolbar"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyramid_debugtoolbar"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyramid_debugtoolbar"
+ "name": "pyramid_debugtoolbar",
+ "package": "pyramid_debugtoolbar",
+ "version": "1.0.0",
+ "title": "مكتبة pyramid_debugtoolbar للغة APL",
+ "description": "مكتبة pyramid_debugtoolbar للغة APL. كلمات عربية للغة APL تلف حزمة pyramid_debugtoolbar.",
+ "entry": "pyramid_debugtoolbar_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyramid_debugtoolbar"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyramid_debugtoolbar"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyramid_debugtoolbar"
 }

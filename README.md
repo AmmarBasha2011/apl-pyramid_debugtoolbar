@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة pyramid_debugtoolbar للغة APL
 
 مكتبة pyramid_debugtoolbar للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyramid_debugtoolbar`.
